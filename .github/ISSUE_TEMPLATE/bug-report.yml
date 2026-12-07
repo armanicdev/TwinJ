@@ -1,0 +1,39 @@
+name: Bug Report
+description: Something in TwinJ doesn't work as it should.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What Happened
+      description: What you did and what went wrong.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What You Expected
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: TwinJ Version
+      description: Shown in About TwinJ.
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - macOS
+        - Windows
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: System Version
+      placeholder: "macOS 15.4"

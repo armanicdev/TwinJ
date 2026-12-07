@@ -1,0 +1,11 @@
+name: Feature Request
+description: An idea that would make TwinJ better.
+labels: [feature]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your Idea
+      description: What you would like TwinJ to do, and why it would help.
+    validations:
+      required: true

@@ -1,0 +1,39 @@
+<p align="center">
+  <img src=".github/banner.png" alt="TwinJ" width="100%">
+</p>
+
+# TwinJ
+
+A friendly Java IDE for students. Write and run Java in one window, with errors explained in plain words.
+
+## Download
+
+| Platform | Requirements | |
+| --- | --- | --- |
+| macOS | macOS 12 or later, Apple silicon or Intel | [Download for Mac](https://github.com/armanicdev/TwinJ/releases/latest/download/TwinJ-macOS.dmg) |
+
+Every version is on the [Releases](https://github.com/armanicdev/TwinJ/releases) page.
+
+## Install on a Mac
+
+1. Open `TwinJ-macOS.dmg` and drag TwinJ into Applications.
+2. The first time you open it, macOS may say it can't check TwinJ. Open System Settings, go to Privacy & Security and click Open Anyway next to TwinJ.
+
+TwinJ runs your code with the Java Development Kit on your Mac. If you don't have one yet, TwinJ shows you where to get it.
+
+## What's Inside
+
+- Run your programs and their tests from the same window.
+- Errors explained in plain words, right next to the line that caused them.
+- A library of short guides that tells you what to do next.
+- An app mode for building your own Java apps.
+
+## Updates
+
+TwinJ checks for a new version once a day and asks before it installs anything. To check now, choose Check for Updates in the TwinJ menu.
+
+## Feedback
+
+Report a bug or ask for a feature in [Issues](https://github.com/armanicdev/TwinJ/issues).
+
+<sub>© 2026 Armanic. All rights reserved.</sub>
