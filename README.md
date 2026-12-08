@@ -11,15 +11,21 @@ A friendly Java IDE for students. Write and run Java in one window, with errors 
 | Platform | Requirements | |
 | --- | --- | --- |
 | macOS | macOS 12 or later, Apple silicon or Intel | [Download for Mac](https://github.com/armanicdev/TwinJ/releases/latest/download/TwinJ-macOS.dmg) |
+| Windows | Windows 10 or 11, 64-bit | [Download for Windows](https://github.com/armanicdev/TwinJ/releases/latest/download/TwinJ-Windows-Setup.exe) |
 
 Every version is on the [Releases](https://github.com/armanicdev/TwinJ/releases) page.
+
+TwinJ runs your code with the Java Development Kit on your computer. If you don't have one yet, TwinJ shows you where to get it.
 
 ## Install on a Mac
 
 1. Open `TwinJ-macOS.dmg` and drag TwinJ into Applications.
 2. The first time you open it, macOS may say it can't check TwinJ. Open System Settings, go to Privacy & Security and click Open Anyway next to TwinJ.
 
-TwinJ runs your code with the Java Development Kit on your Mac. If you don't have one yet, TwinJ shows you where to get it.
+## Install on Windows
+
+1. Open `TwinJ-Windows-Setup.exe`. If Windows says it protected your PC, click More info, then Run anyway.
+2. Choose Install for me only and follow the steps. It needs no administrator password.
 
 ## What's Inside
 
@@ -30,7 +36,7 @@ TwinJ runs your code with the Java Development Kit on your Mac. If you don't hav
 
 ## Updates
 
-TwinJ checks for a new version once a day and asks before it installs anything. To check now, choose Check for Updates in the TwinJ menu.
+TwinJ checks for a new version once a day and asks before it installs anything. To check now, choose Check for Updates in the TwinJ menu on a Mac, or in the Help menu on Windows.
 
 ## Feedback
 
