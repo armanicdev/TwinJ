@@ -36,7 +36,7 @@ TwinJ runs your code with the Java Development Kit on your computer. If you don'
 
 ## Updates
 
-TwinJ checks for a new version once a day and asks before it installs anything. To check now, choose Check for Updates in the TwinJ menu on a Mac, or in the Help menu on Windows.
+TwinJ checks for a new version once a day and asks before it installs anything. To check now, choose Check for Updates in the TwinJ menu on a Mac. On Windows, press Ctrl+K and choose Check for Updates.
 
 ## Feedback
 
