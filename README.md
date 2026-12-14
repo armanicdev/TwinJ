@@ -15,7 +15,7 @@ A friendly Java IDE for students. Write and run Java in one window, with errors 
 
 Every version is on the [Releases](https://github.com/armanicdev/TwinJ/releases) page.
 
-TwinJ runs your code with the Java Development Kit on your computer. If you don't have one yet, TwinJ shows you where to get it.
+TwinJ runs your code with the Java Development Kit on your computer. If you don't have one yet, TwinJ downloads it for you inside the app.
 
 ## Install on a Mac
 
@@ -30,9 +30,9 @@ TwinJ runs your code with the Java Development Kit on your computer. If you don'
 ## What's Inside
 
 - Run your programs and their tests from the same window.
-- Errors explained in plain words, right next to the line that caused them.
-- A library of short guides that tells you what to do next.
-- An app mode for building your own Java apps.
+- Errors explained in plain words while you type, right beside the line that caused them.
+- A Claude chat pane beside the editor using your own Claude account, with voice input on Apple silicon.
+- Package your Java project into a runnable jar from the app.
 
 ## Updates
 
